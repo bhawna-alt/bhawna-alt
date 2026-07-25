@@ -74,10 +74,7 @@ AI-powered app that analyzes conversational sentiment in real time, using NLP to
 
 ---
 
-## 📊 GitHub Stats
 
-![Bhawna's GitHub stats](https://github-readme-stats-pi-steel-40.vercel.app/api?username=bhawna-alt&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats-pi-steel-40.vercel.app/api/top-langs/?username=bhawna-alt&layout=compact&hide_border=true)
 
 ---
 
