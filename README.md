@@ -8,7 +8,7 @@ I build full-stack applications, machine learning pipelines, and LLM-integrated 
 - 🔭 Currently: **AI Program Fellow** at Cornell's Breakthrough Tech AI initiative — building an industry-facing AI/ML portfolio through team-based challenge projects (AI Studio)
 - 🌱 Learning: graph-based machine learning and computational modeling for molecular research (Honors Thesis)
 - 👯 Looking to collaborate on: full-stack, ML, or LLM-integrated projects
-- 🤔 Looking for: a software / AI engineering internship
+- 🤔 Looking for: a Summer 2027 software / AI / ML internship
 - 💬 Ask me about: React, Python, machine learning, or prompt engineering
 - 📫 Reach me: bhawna@umass.edu
 - ⚡ Fun fact: I'm double-majoring in Computer Science *and* Chemistry — code by day, chemistry by... also day
@@ -46,9 +46,27 @@ I build full-stack applications, machine learning pipelines, and LLM-integrated 
 
 ## 🚀 Featured Projects
 
+### 🎬 Vantage — Interactive Documentary Engine · *HackPrinceton 2026*
+🥉 **3rd Place (Special Honor), Amazon "Best Practical AI Innovation" track.** An AI engine that turns any event in US or world history, past or present, into an interactive documentary. It finds and pulls its own sources rather than relying on a hand-picked set. Demo topics included the Battle of Princeton and the Titanic. I worked as knowledge curator and led the demo and submission.
+
+### 💼 Predicting Job Satisfaction from Person-Job Fit · *Break Through Tech AI Studio × SwYtch*
+Fall 2026 team project with host company SwYtch. I am building the KNN model that predicts job dissatisfaction from NSCG survey data combined with O*NET occupation features, and presenting results to our challenge advisors. [Team repo →](https://github.com/Break-Through-Tech/Swytch-2D-predicting-job-satisfaction-from-person-job-fit)
+**Tech:** Python, Scikit-learn, Pandas
+
+### 🧪 Computational Chemistry Research · *Prof. Scott Auerbach's Lab, UMass Amherst*
+Machine learning on graph-structured chemical data, with a focus on clean, quality-checked ML pipelines for molecular research.
+**Tech:** Python, graph-based ML
+
+### 📍 StudySpot UMass *(in progress)*
+A mobile app that shows UMass Amherst students which study spots are open, so they can walk straight to a free seat instead of searching building to building.
+**Tech:** React Native, Expo
+
 ### 🌟 [MinuteCal](https://github.com/bhawna-alt/minutecal)
-Full-stack web app that aggregates UMass Amherst events from multiple campus platforms (Localist, Campus Pulse) into one searchable interface, covering 300+ student organizations.
+Full-stack web app that aggregates UMass Amherst events from multiple campus platforms (Localist, Campus Pulse) into one searchable interface, covering 300+ student organizations. Tested with about 1,000 students, with feedback from the Chancellor's Office and the Isenberg Entrepreneurship Center.
 **Tech:** React, Node.js, Express.js, REST APIs, Vercel
+
+### 🩺 Automated Blood Pressure Monitor *(ongoing)*
+A prototype BP machine designed so people with less formal education can check their own vitals without help, working toward an accessible healthcare and AI tool for rural communities.
 
 ### 📊 [Airbnb Price Prediction](https://github.com/bhawna-alt/airbnb-price-prediction)
 Machine learning model that predicts Airbnb listing prices from structured housing and property features, including data preprocessing, feature engineering, and model evaluation.
@@ -58,7 +76,7 @@ Machine learning model that predicts Airbnb listing prices from structured housi
 Interactive, responsive dashboard for visualizing financial market data, built with reusable React components and deployed publicly.
 **Tech:** JavaScript, React, Tailwind CSS
 
-### 💬 Digital Empathy Coach — *HackUMass XII*
+### 💬 Digital Empathy Coach · *HackUMass XII*
 AI-powered app that analyzes conversational sentiment in real time, using NLP to detect emotional cues and generate context-aware feedback during virtual meetings.
 **Tech:** Python, OpenAI API, JavaScript
 
@@ -71,10 +89,6 @@ AI-powered app that analyzes conversational sentiment in real time, using NLP to
 - ICons Scholar — AI & the Future of Work Track
 - Certificate in Machine Learning, Cornell University (Breakthrough Tech AI Program)
 - AI Engineering Fellow, CodePath — Applied AI Engineering Pathway
-
----
-
-
 
 ---
 
