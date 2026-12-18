@@ -50,7 +50,7 @@ I build full-stack applications, machine learning pipelines, and LLM-integrated 
 🥉 **3rd Place (Special Honor), Amazon "Best Practical AI Innovation" track.** An AI engine that turns any event in US or world history, past or present, into an interactive documentary. It finds and pulls its own sources rather than relying on a hand-picked set. Demo topics included the Battle of Princeton and the Titanic. I worked as knowledge curator and led the demo and submission.
 
 ### 💼 Predicting Job Satisfaction from Person-Job Fit · *Break Through Tech AI Studio × SwYtch*
-Fall 2026 team project with host company SwYtch. I am building the KNN model that predicts job dissatisfaction from NSCG survey data combined with O*NET occupation features, and presenting results to our challenge advisors. [Team repo →](https://github.com/Break-Through-Tech/Swytch-2D-predicting-job-satisfaction-from-person-job-fit)
+Fall 2026 team project with host company SwYtch. I built and evaluated the K-Nearest Neighbors model on NSCG survey data combined with O*NET occupation features, compared it against the team's other four models, and made the final presentation slides on the problem, data sources and data integration. [Team repo →](https://github.com/Break-Through-Tech/Swytch-2D-predicting-job-satisfaction-from-person-job-fit)
 **Tech:** Python, Scikit-learn, Pandas
 
 ### 🧪 Computational Chemistry Research · *Prof. Scott Auerbach's Lab, UMass Amherst*
@@ -69,12 +69,16 @@ Full-stack web app that aggregates UMass Amherst events from multiple campus pla
 A prototype BP machine designed so people with less formal education can check their own vitals without help, working toward an accessible healthcare and AI tool for rural communities.
 
 ### 📊 [Airbnb Price Prediction](https://github.com/bhawna-alt/airbnb-price-prediction)
-Machine learning model that predicts Airbnb listing prices from structured housing and property features, including data preprocessing, feature engineering, and model evaluation.
-**Tech:** Python, Scikit-learn, Pandas, NumPy
+Predicts nightly prices for 28,000 NYC listings. Gradient boosting reaches R² 0.64 compared to 0.48 for linear regression, and the repo includes an annotated notebook (EDA, feature importance, error analysis) plus train and evaluate scripts.
+**Tech:** Python, Scikit-learn, Pandas, NumPy, Matplotlib
+
+### 🏨 [Hotel Cancellation Predictor](https://github.com/bhawna-alt/hotel-cancellation-predictor)
+Logistic regression that predicts hotel booking cancellations. I documented the pipeline, fixed a docstring that didn't match the code, found and replaced a stale results file that the current code couldn't reproduce, and added a per-hotel breakdown showing the model catches far fewer resort cancellations.
+**Tech:** Python, Scikit-learn, Pandas
 
 ### 📈 [Stock Dashboard](https://github.com/bhawna-alt/stock-dashboard)
-Interactive, responsive dashboard for visualizing financial market data, built with reusable React components and deployed publicly.
-**Tech:** JavaScript, React, Tailwind CSS
+React dashboard that shows live stock prices and daily change from the Finnhub API, with reusable components and loading and error states.
+**Tech:** JavaScript, React, Vite, Tailwind CSS
 
 ### 💬 Digital Empathy Coach · *HackUMass XII*
 AI-powered app that analyzes conversational sentiment in real time, using NLP to detect emotional cues and generate context-aware feedback during virtual meetings.
